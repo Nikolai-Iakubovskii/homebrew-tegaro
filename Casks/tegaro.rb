@@ -1,6 +1,6 @@
 cask "tegaro" do
-  version "0.1.109"
-  sha256 "d1823415e11240ea16ef028338dd80c2454e93105166cd9a4acfa71a37999760"
+  version "0.1.110"
+  sha256 "529422018a4cb46b68c0bdc5cb56c61a0e212706167ccf231a1b8f635a92be4d"
 
   url "https://releases.klavadabra.com/Tegaro-#{version}.dmg"
   name "Tegaro"
